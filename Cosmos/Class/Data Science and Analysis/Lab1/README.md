@@ -1,10 +1,9 @@
-# 📘 Lab 1: Introduction to NumPy & Pandas
-
 | | |
 |---|---|
 | **Name** | Oshan Bajracharya |
 | **Roll No.** | 230328 |
 | **Date** | Nov 25 2026 |
+# 📘 Lab 1: Introduction to NumPy & Pandas
 
 ## 📖 About This Lab
 
@@ -15,16 +14,6 @@ In this lab we learned two important Python libraries used in data science.
 | **NumPy** | Works with numbers and arrays. It is fast and good for maths. |
 | **Pandas** | Works with tables of data (rows and columns), like Excel in Python. |
 
-Each section has:
-
-1. **Code written in the lab**, shown with its real output.
-2. **A table of functions**, with their use and syntax.
-
-## 📑 Contents
-
-- [1. NumPy](#1-numpy)
-- [2. Pandas](#2-pandas)
-- [Conclusion](#conclusion)
 
 ---
 
