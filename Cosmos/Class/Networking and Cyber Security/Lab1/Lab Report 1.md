@@ -105,7 +105,6 @@ The decrypted message is:
  Hello, World!
 ```
 
-[Insert a screenshot of your own program output here.]
 
 ## 8. Observations and Analysis
 
