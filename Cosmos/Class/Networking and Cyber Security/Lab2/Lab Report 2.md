@@ -1,4 +1,4 @@
-# Lab Report: Polyalphabetic (Vigenère) and Playfair Ciphers in Python
+# Lab Report: Polyalphabetic and Playfair Ciphers in Python
 
 **Name:** Oshan Bajracharya  
 **Roll No:** 230328  
@@ -6,7 +6,7 @@
 
 ## 1. Aim
 
-To implement the polyalphabetic (Vigenère) cipher and the Playfair cipher in Python, and use them to encrypt and decrypt text with a keyword.
+To implement the polyalphabetic cipher and the Playfair cipher in Python, and use them to encrypt and decrypt text with a keyword.
 
 ## 2. Objectives
 
@@ -18,7 +18,7 @@ To implement the polyalphabetic (Vigenère) cipher and the Playfair cipher in Py
 
 ## 3. Theory
 
-### 3.1 Polyalphabetic (Vigenère) cipher
+### 3.1 Polyalphabetic cipher
 
 A polyalphabetic cipher uses more than one substitution alphabet. In the Vigenère cipher, a keyword is repeated along the length of the plaintext, and each keyword letter gives the shift for the plaintext letter above it. The same plaintext letter can therefore be encrypted to different ciphertext letters at different positions.
 
